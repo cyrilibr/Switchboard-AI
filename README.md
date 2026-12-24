@@ -29,7 +29,7 @@ It runs entirely on your own computer. It calls no AI API, connects to no extern
 
 ## Try the offline demo (no install)
 
-1. Download **`Switchboard-AI-Demo-2.0.0-rc.2.html`** (and optional `SHA256SUMS-2.0.0-rc.2.txt`) from the [GitHub Release](../../releases).
+1. Download **`Switchboard-AI-Demo-2.0.0-rc.2.html`** (and optional `SHA256SUMS-2.0.0-rc.2.txt`) from the [GitHub Release](https://github.com/cyrilibr/Switchboard-AI/releases).
 2. *(Optional)* Verify its SHA-256 hash:
    ```powershell
    Get-FileHash Switchboard-AI-Demo-2.0.0-rc.2.html -Algorithm SHA256
@@ -47,7 +47,7 @@ Everything works offline except CSV/JSONL file import, saved SQLite decisions, a
 
 Requires **Python 3.12** from [python.org](https://www.python.org/downloads/) and an internet connection on first launch only (to install 16 hash-pinned Python packages into a local `.venv`).
 
-1. Download and unzip **`Switchboard-AI-2.0.0-rc.2.zip`** from the [GitHub Release](../../releases).
+1. Download and unzip **`Switchboard-AI-2.0.0-rc.2.zip`** from the [GitHub Release](https://github.com/cyrilibr/Switchboard-AI/releases).
 2. Double-click `Switchboard.cmd`, or run `.\scripts\start.ps1` in PowerShell.
 3. Your browser opens at `http://127.0.0.1:8321` (reachable from your computer only). Close the terminal window to stop the server; delete the folder to remove everything.
 
