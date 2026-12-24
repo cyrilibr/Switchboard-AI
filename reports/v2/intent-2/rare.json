@@ -1,0 +1,29 @@
+{
+ "pool": "English requests of the new sample after the first 300",
+ "result": {
+  "data": {
+   "found": 12,
+   "right": 4
+  },
+  "documents": {
+   "found": 6,
+   "right": 2
+  },
+  "slides": {
+   "found": 6,
+   "right": 3
+  },
+  "vision": {
+   "found": 4,
+   "right": 0
+  },
+  "summarize": {
+   "found": 16,
+   "right": 8
+  },
+  "translate": {
+   "found": 20,
+   "right": 10
+  }
+ }
+}

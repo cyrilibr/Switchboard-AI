@@ -1,0 +1,12 @@
+{
+ "intent.json": "2ea595dfff5cdfeacbe0714bec62e4df95f09f9a547a4ca8f0ea5bfba07063a4",
+ "chosen": {
+  "candidate": "D",
+  "C": 16,
+  "min_df": 2,
+  "real_weight": 3,
+  "cut": 0.3,
+  "macro_f1": 0.6541,
+  "micro_f1": 0.6316
+ }
+}

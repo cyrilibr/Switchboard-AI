@@ -1,0 +1,186 @@
+{
+ "frozen": {
+  "sha256": {
+   "rules.json": "f0b0fe6715d827af6fcd64be4f58d5c271f36c10a3a1d2d5fb8b21cf4a1faf3c",
+   "needs.json": "7fb3a458e9c4c63827aa71f4fc2fb62596cb95abf3d21fada1f72783c19fed26",
+   "reader.json": "3d7e4f7910bc5f518eeaf4f659c2c5d563684143cffffedd7d94f739f9df63f0",
+   "intent.py": "38ad3ec3a030cb23f0555ef7d900d59ff4ed3f27f24da164ac9bf2ae66cae927",
+   "weak.json": "a297a115e1191aa05b55f70c25b20d901726e732404fc30388f795c913adaee6"
+  },
+  "chosen": {
+   "setting": {
+    "C": 1,
+    "min_words": 10,
+    "min_pieces": 40,
+    "real_weight": 3,
+    "balanced": true
+   },
+   "terms": 1546,
+   "cut": 0.5,
+   "macro_f1": 0.5648
+  }
+ },
+ "english": {
+  "requests": 300,
+  "with_a_task": 260,
+  "positives": {
+   "writing": 101,
+   "learning": 70,
+   "math": 8,
+   "coding": 44,
+   "research": 22,
+   "data": 6,
+   "documents": 0,
+   "slides": 2,
+   "vision": 0,
+   "summarize": 2,
+   "translate": 9
+  },
+  "R1": {
+   "macro_f1": 0.456,
+   "micro_f1": 0.466,
+   "found_tasks_right": 0.496,
+   "nothing_found_although_there_is_a_task": 0.404,
+   "first_task_right": 0.396,
+   "something_found_although_there_is_none": 0.325,
+   "f1": {
+    "writing": 0.575,
+    "learning": 0.375,
+    "math": 0.533,
+    "coding": 0.644,
+    "research": 0.146,
+    "translate": 0.462
+   }
+  },
+  "R2": {
+   "macro_f1": 0.537,
+   "micro_f1": 0.543,
+   "found_tasks_right": 0.527,
+   "nothing_found_although_there_is_a_task": 0.223,
+   "first_task_right": 0.523,
+   "something_found_although_there_is_none": 0.5,
+   "f1": {
+    "writing": 0.695,
+    "learning": 0.453,
+    "math": 0.667,
+    "coding": 0.689,
+    "research": 0.293,
+    "translate": 0.429
+   }
+  },
+  "H": {
+   "macro_f1": 0.626,
+   "micro_f1": 0.675,
+   "found_tasks_right": 0.673,
+   "nothing_found_although_there_is_a_task": 0.1,
+   "first_task_right": 0.669,
+   "something_found_although_there_is_none": 0.475,
+   "f1": {
+    "writing": 0.775,
+    "learning": 0.484,
+    "math": 0.75,
+    "coding": 0.83,
+    "research": 0.491,
+    "translate": 0.429
+   }
+  },
+  "gain_R2_over_R1": {
+   "estimate": 0.081,
+   "low": 0.033,
+   "high": 0.14
+  },
+  "gain_H_over_R2": {
+   "estimate": 0.089,
+   "low": 0.007,
+   "high": 0.176
+  },
+  "gain_H_over_R1": {
+   "estimate": 0.17,
+   "low": 0.075,
+   "high": 0.268
+  }
+ },
+ "french": {
+  "requests": 143,
+  "with_a_task": 120,
+  "positives": {
+   "writing": 44,
+   "learning": 35,
+   "math": 6,
+   "coding": 20,
+   "research": 12,
+   "data": 2,
+   "documents": 0,
+   "slides": 0,
+   "vision": 0,
+   "summarize": 2,
+   "translate": 3
+  },
+  "R1": {
+   "macro_f1": 0.42,
+   "micro_f1": 0.432,
+   "found_tasks_right": 0.49,
+   "nothing_found_although_there_is_a_task": 0.45,
+   "first_task_right": 0.358,
+   "something_found_although_there_is_none": 0.304,
+   "f1": {
+    "writing": 0.657,
+    "learning": 0.25,
+    "math": 0.444,
+    "coding": 0.75,
+    "research": 0.0
+   }
+  },
+  "R2": {
+   "macro_f1": 0.454,
+   "micro_f1": 0.514,
+   "found_tasks_right": 0.582,
+   "nothing_found_although_there_is_a_task": 0.4,
+   "first_task_right": 0.425,
+   "something_found_although_there_is_none": 0.435,
+   "f1": {
+    "writing": 0.657,
+    "learning": 0.457,
+    "math": 0.444,
+    "coding": 0.71,
+    "research": 0.0
+   }
+  },
+  "H": {
+   "macro_f1": 0.469,
+   "micro_f1": 0.563,
+   "found_tasks_right": 0.57,
+   "nothing_found_although_there_is_a_task": 0.142,
+   "first_task_right": 0.542,
+   "something_found_although_there_is_none": 0.391,
+   "f1": {
+    "writing": 0.595,
+    "learning": 0.61,
+    "math": 0.4,
+    "coding": 0.645,
+    "research": 0.095
+   }
+  },
+  "gain_R2_over_R1": {
+   "estimate": 0.033,
+   "low": -0.003,
+   "high": 0.068
+  },
+  "gain_H_over_R2": {
+   "estimate": 0.015,
+   "low": -0.04,
+   "high": 0.075
+  },
+  "gain_H_over_R1": {
+   "estimate": 0.049,
+   "low": -0.01,
+   "high": 0.111
+  }
+ },
+ "labels": "one pass by an AI (Claude) before any prediction was made, not by people",
+ "labels_sha256": {
+  "labels_english.txt": "217ddf773d41c853728912ea3b06062b8059542ef35a0ec18a986d5355278c69",
+  "labels_french.txt": "0ee82b321e1fd183f1f069ed4c4e96a824af3ad08ce440e3a84280f74402ec1f"
+ },
+ "ships": "H"
+}

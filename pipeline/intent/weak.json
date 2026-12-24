@@ -1,0 +1,13 @@
+{
+ "writing": ["write a", "write an", "write me", "write the", "write about", "write", "writing", "email*", "letter", "report", "article", "novel", "stories", "lettre", "documentation", "character*", "scene", "chapter", "corrige*"],
+ "learning": ["what is", "what are", "what does", "what do", "what s", "whats", "how does", "how do", "how can", "how to", "how is", "how are", "why is", "why do", "why does", "why are", "why did", "why", "understand*", "biology", "physics", "chemistry", "history", "philosophy", "describe", "define", "meaning of", "tell me about", "pourquoi", "comment", "qu est ce", "quelle est", "quel est", "teach*", "learning", "exam", "exams", "quiz*", "tutor*"],
+ "math": ["calculate", "equation*", "matrix", "matrices", "probability", "proof", "prove", "solve", "derivative*", "integral", "how many", "how much", "math", "mathematics", "geometry"],
+ "coding": ["function", "functions", "error", "errors", "script", "program", "programming", "programme", "software", "app", "api", "algorithm*", "database", "website", "bug*", "pipeline", "deploy*", "unity", "server", "react", "site web"],
+ "research": ["research", "who is", "who are", "compare", "comparison", "latest", "facts", "references", "sources", "find out", "find", "list of", "list", "which", "recommend*", "best", "top 10", "give me", "is there", "are there", "recherche*"],
+ "data": ["dataset*", "data", "chart*", "dashboard*", "statistic*", "regression", "forecast*", "trends", "pivot", "donnees"],
+ "documents": ["document", "documents", "contract*", "invoice*", "docx", "paper", "papers", "manual", "handbook", "ebook", "facture*", "contrat*"],
+ "slides": ["slides", "presentation*"],
+ "vision": ["image", "images", "photo*", "picture*", "diagram*", "drawing*"],
+ "summarize": ["extract*", "bullet points"],
+ "translate": ["en anglais", "en espagnol", "in english", "in french", "in spanish"]
+}

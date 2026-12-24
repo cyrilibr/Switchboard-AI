@@ -1,0 +1,32 @@
+{
+  "name": "switchboard-web",
+  "private": true,
+  "version": "2.0.0-rc.2",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit && oxlint src tests",
+    "build": "vite build",
+    "build:demo": "vite build --mode demo",
+    "test": "vitest run .test.ts",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "5.3.1",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "oxlint": "1.99.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

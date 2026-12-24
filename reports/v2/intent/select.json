@@ -1,0 +1,349 @@
+{
+ "labels_used": [
+  "writing",
+  "learning",
+  "math",
+  "coding",
+  "research"
+ ],
+ "chosen": {
+  "candidate": "D",
+  "C": 16,
+  "min_df": 2,
+  "real_weight": 3,
+  "cut": 0.3,
+  "macro_f1": 0.6541,
+  "micro_f1": 0.6316
+ },
+ "all": [
+  {
+   "candidate": "A rules",
+   "macro_f1": 0.4475,
+   "micro_f1": 0.4538
+  },
+  {
+   "candidate": "D",
+   "C": 16,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.3,
+   "macro_f1": 0.6541,
+   "micro_f1": 0.6316
+  },
+  {
+   "candidate": "D",
+   "C": 1,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.643,
+   "micro_f1": 0.6282
+  },
+  {
+   "candidate": "D",
+   "C": 4,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.6424,
+   "micro_f1": 0.6245
+  },
+  {
+   "candidate": "D",
+   "C": 1,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.6412,
+   "micro_f1": 0.6232
+  },
+  {
+   "candidate": "D",
+   "C": 4,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.4,
+   "macro_f1": 0.638,
+   "micro_f1": 0.6189
+  },
+  {
+   "candidate": "D",
+   "C": 4,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.6376,
+   "micro_f1": 0.6245
+  },
+  {
+   "candidate": "D",
+   "C": 16,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.3,
+   "macro_f1": 0.6298,
+   "micro_f1": 0.6119
+  },
+  {
+   "candidate": "D",
+   "C": 16,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.35,
+   "macro_f1": 0.6242,
+   "micro_f1": 0.6061
+  },
+  {
+   "candidate": "D",
+   "C": 4,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.4,
+   "macro_f1": 0.6241,
+   "micro_f1": 0.6113
+  },
+  {
+   "candidate": "C",
+   "C": 1,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.6229,
+   "micro_f1": 0.6026
+  },
+  {
+   "candidate": "C",
+   "C": 1,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.6223,
+   "micro_f1": 0.6053
+  },
+  {
+   "candidate": "D",
+   "C": 1,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.45,
+   "macro_f1": 0.6172,
+   "micro_f1": 0.6022
+  },
+  {
+   "candidate": "C",
+   "C": 4,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.35,
+   "macro_f1": 0.6139,
+   "micro_f1": 0.6006
+  },
+  {
+   "candidate": "D",
+   "C": 16,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.3,
+   "macro_f1": 0.6074,
+   "micro_f1": 0.6007
+  },
+  {
+   "candidate": "C",
+   "C": 4,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.55,
+   "macro_f1": 0.6027,
+   "micro_f1": 0.6024
+  },
+  {
+   "candidate": "C",
+   "C": 4,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.3,
+   "macro_f1": 0.6018,
+   "micro_f1": 0.5836
+  },
+  {
+   "candidate": "D",
+   "C": 1,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.45,
+   "macro_f1": 0.5979,
+   "micro_f1": 0.5926
+  },
+  {
+   "candidate": "C",
+   "C": 4,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.55,
+   "macro_f1": 0.5929,
+   "micro_f1": 0.5968
+  },
+  {
+   "candidate": "C",
+   "C": 16,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.55,
+   "macro_f1": 0.592,
+   "micro_f1": 0.6033
+  },
+  {
+   "candidate": "C",
+   "C": 1,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.4,
+   "macro_f1": 0.5893,
+   "micro_f1": 0.5906
+  },
+  {
+   "candidate": "C",
+   "C": 1,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.4,
+   "macro_f1": 0.5892,
+   "micro_f1": 0.5894
+  },
+  {
+   "candidate": "C",
+   "C": 16,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.3,
+   "macro_f1": 0.588,
+   "micro_f1": 0.5658
+  },
+  {
+   "candidate": "C",
+   "C": 16,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.6,
+   "macro_f1": 0.5876,
+   "micro_f1": 0.595
+  },
+  {
+   "candidate": "B",
+   "C": 4,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.25,
+   "macro_f1": 0.5815,
+   "micro_f1": 0.5651
+  },
+  {
+   "candidate": "C",
+   "C": 16,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.6,
+   "macro_f1": 0.5804,
+   "micro_f1": 0.5892
+  },
+  {
+   "candidate": "B",
+   "C": 1,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.5788,
+   "micro_f1": 0.5768
+  },
+  {
+   "candidate": "B",
+   "C": 1,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.4,
+   "macro_f1": 0.5775,
+   "micro_f1": 0.5849
+  },
+  {
+   "candidate": "B",
+   "C": 4,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.25,
+   "macro_f1": 0.5756,
+   "micro_f1": 0.5634
+  },
+  {
+   "candidate": "B",
+   "C": 16,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.2,
+   "macro_f1": 0.5739,
+   "micro_f1": 0.5596
+  },
+  {
+   "candidate": "B",
+   "C": 4,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.3,
+   "macro_f1": 0.5712,
+   "micro_f1": 0.5618
+  },
+  {
+   "candidate": "B",
+   "C": 4,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.3,
+   "macro_f1": 0.5662,
+   "micro_f1": 0.5587
+  },
+  {
+   "candidate": "B",
+   "C": 16,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.2,
+   "macro_f1": 0.5653,
+   "micro_f1": 0.547
+  },
+  {
+   "candidate": "B",
+   "C": 1,
+   "min_df": 3,
+   "real_weight": 1,
+   "cut": 0.45,
+   "macro_f1": 0.5648,
+   "micro_f1": 0.5695
+  },
+  {
+   "candidate": "B",
+   "C": 1,
+   "min_df": 2,
+   "real_weight": 1,
+   "cut": 0.4,
+   "macro_f1": 0.5611,
+   "micro_f1": 0.5605
+  },
+  {
+   "candidate": "B",
+   "C": 16,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.25,
+   "macro_f1": 0.5356,
+   "micro_f1": 0.5443
+  },
+  {
+   "candidate": "B",
+   "C": 16,
+   "min_df": 3,
+   "real_weight": 3,
+   "cut": 0.2,
+   "macro_f1": 0.532,
+   "micro_f1": 0.5337
+  }
+ ]
+}

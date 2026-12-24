@@ -1,0 +1,40 @@
+# Local state and private data
+data/
+*.db
+*.db-*
+*.sqlite
+*.log
+.env*
+# Environments, caches and builds
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+web/dist/
+web/dist-demo/
+web/test-results/
+web/playwright-report/
+dist/
+# Research records and working notes. The public files are the ones scripts/package.py lists, with four folders of totals.
+reports/*
+!reports/v2/
+reports/v2/*
+!reports/v2/advice/
+!reports/v2/intent/
+!reports/v2/intent-2/
+!reports/v2/missing/
+SWITCHBOARD-INDEPENDENT-AUDIT.md
+AUDIT-FINDINGS-STATUS.md
+REMEDIATION-REPORT.md
+AI-BRAIN-HANDOFF*.md
+BUILD-LEDGER.md
+MASTER-BUILD-PLAN.md
+PROGRESS.md
+PHASE*.md
+Switchboard-Phase-0.md
+CLAUDE.md
+Switchboard-2.0-Master-Execution.md
+SWITCHBOARD-2.0-*
+FINAL-RELEASE-REVIEW.md
+FINAL-REMEDIATION.md

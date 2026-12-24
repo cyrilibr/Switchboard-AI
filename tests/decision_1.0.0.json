@@ -1,0 +1,588 @@
+{
+ "created": "2026-12-24T12:10:30+00:00",
+ "engine_version": "1.0.0",
+ "input_sha256": "f9174077027c1f7a08097c83019b200705148bcb1f8a617b493680bf90ed0cb8",
+ "prior_sha256": "e6dc82fa9d5e95575c72b9018b7441b27da2828ec88677016c48539c4b412430",
+ "request": {
+  "evidence_id": 2,
+  "incumbent_run": "atlas-2-2026-11",
+  "challenger_run": "comet-mini-2026-11",
+  "incumbent_by_task": {},
+  "task_floor": 0.05,
+  "overall_floor": 0.02,
+  "monthly_requests": 250000.0,
+  "shares": null,
+  "prices": {},
+  "challenger_price_multiple": 1.0,
+  "label_price": 0.5,
+  "error_cost": 0.0,
+  "incumbent_graded": true,
+  "planned_labels": null,
+  "months": 12.0,
+  "challenger_outage": 0.0,
+  "challenger_retry_rate": 0.0,
+  "use_history": true
+ },
+ "result": {
+  "engine_version": "1.0.0",
+  "headline": "Switch 2 of 5 tasks to Comet-mini (example). 2 tasks need better evidence.",
+  "verdict": "switch",
+  "challenger": {
+   "name": "Comet-mini (example)",
+   "provider": "Example Labs",
+   "checkpoint": "comet-mini-rev-a",
+   "run_date": "2026-11-18"
+  },
+  "incumbents": [
+   "Atlas-2 (example)"
+  ],
+  "evidence": {
+   "id": 2,
+   "filename": "evaluation.csv",
+   "sha256": "9fe80dc1c4eab71c2fe764af7b2e5abfeb2fab56d02a800ee520bc48123d56b2",
+   "synthetic": true,
+   "source": "Invented for this project"
+  },
+  "prior": {
+   "id": 1,
+   "sha256": "e6dc82fa9d5e95575c72b9018b7441b27da2828ec88677016c48539c4b412430",
+   "message": "6 known models from evidence 1: history.csv."
+  },
+  "policy": {
+   "task_floor": 0.05,
+   "overall_floor": 0.02,
+   "pooled_caution": 1.0,
+   "plain_caution": 1.2816,
+   "min_pairs": 4,
+   "max_failure_rate": 0.02
+  },
+  "tasks": [
+   {
+    "task": "Call summaries",
+    "verdict": "keep",
+    "reason": "below_floor",
+    "reason_title": "Worse than your limit",
+    "why": "On 180 shared answers, the new model looks 22.2 points worse, and the likely range runs from 27.6 points worse to 16.9 points worse. All of that range is past your limit of 5 points worse.",
+    "change": "More answers are unlikely to help. Accepting a larger loss would.",
+    "notes": [],
+    "share": 0.2,
+    "incumbent": "Atlas-2 (example)",
+    "counts": {
+     "task": "Call summaries",
+     "n": 180,
+     "sum_diff": -40.0,
+     "sum_abs": 56.0,
+     "attempted": 180,
+     "incumbent_failed": 0,
+     "challenger_failed": 0,
+     "missing": 0,
+     "unparsed_incumbent": 0,
+     "unparsed_challenger": 0,
+     "better": 8.0,
+     "worse": 48.0
+    },
+    "used": {
+     "method": "plain",
+     "mean": -0.2222222222222222,
+     "sd": 0.04171242908207025,
+     "low": -0.2756808713338034,
+     "high": -0.16876357311064097,
+     "verdict": "keep"
+    },
+    "plain": {
+     "method": "plain",
+     "mean": -0.2222222222222222,
+     "sd": 0.04171242908207025,
+     "low": -0.2756808713338034,
+     "high": -0.16876357311064097,
+     "verdict": "keep"
+    },
+    "pooled": null,
+    "prior": null,
+    "cost": {
+     "incumbent": 0.012771655555555556,
+     "challenger": 0.0018394555555555558,
+     "saving": 0.0109322,
+     "basis": {
+      "incumbent": "listed",
+      "challenger": "listed"
+     }
+    },
+    "recurring": 0.0109322
+   },
+   {
+    "task": "Order extraction",
+    "verdict": "switch",
+    "reason": "clears_floor",
+    "reason_title": "Within your limit",
+    "why": "With 240 shared answers here, your other tasks and earlier models taken together, the new model looks 0.6 points worse, and the likely range runs from 2.8 points worse to 1.6 points better. All of that range is inside your limit of 5 points worse.",
+    "change": "A stricter limit, a price rise or new failures would reopen this.",
+    "notes": [
+     {
+      "code": "unparsed_answers",
+      "title": "Some answers were unreadable",
+      "text": "Answers that could not be read count as wrong. Check that the grader is not at fault."
+     }
+    ],
+    "share": 0.26666666666666666,
+    "incumbent": "Atlas-2 (example)",
+    "counts": {
+     "task": "Order extraction",
+     "n": 240,
+     "sum_diff": 0.0,
+     "sum_abs": 42.0,
+     "attempted": 240,
+     "incumbent_failed": 0,
+     "challenger_failed": 0,
+     "missing": 0,
+     "unparsed_incumbent": 0,
+     "unparsed_challenger": 23,
+     "better": 21.0,
+     "worse": 21.0
+    },
+    "used": {
+     "method": "pooled",
+     "mean": -0.005986996986386145,
+     "sd": 0.022217764637318012,
+     "low": -0.028204761623704156,
+     "high": 0.016230767650931868,
+     "verdict": "switch"
+    },
+    "plain": {
+     "method": "plain",
+     "mean": 0.0,
+     "sd": 0.027209522721315108,
+     "low": -0.03487172431963744,
+     "high": 0.03487172431963744,
+     "verdict": "switch"
+    },
+    "pooled": {
+     "method": "pooled",
+     "mean": -0.005986996986386145,
+     "sd": 0.022217764637318012,
+     "low": -0.028204761623704156,
+     "high": 0.016230767650931868,
+     "verdict": "switch"
+    },
+    "prior": {
+     "mean": -0.04930555555555555,
+     "sd": 0.05897672008625795
+    },
+    "cost": {
+     "incumbent": 0.004193972916666667,
+     "challenger": 0.0005941741666666666,
+     "saving": 0.00359979875,
+     "basis": {
+      "incumbent": "listed",
+      "challenger": "listed"
+     }
+    },
+    "recurring": 0.00359979875
+   },
+   {
+    "task": "Policy answers",
+    "verdict": "insufficient",
+    "reason": "range_crosses_floor",
+    "reason_title": "Too close to call",
+    "why": "With 70 shared answers here, your other tasks and earlier models taken together, the new model looks 2.6 points worse, and the likely range runs from 5.7 points worse to 0.5 points better. Your limit of 5 points worse falls inside that range, so either answer could be right.",
+    "change": "More graded answers would narrow the range. The evidence planner estimates how many.",
+    "notes": [],
+    "share": 0.07777777777777778,
+    "incumbent": "Atlas-2 (example)",
+    "counts": {
+     "task": "Policy answers",
+     "n": 70,
+     "sum_diff": -5.0,
+     "sum_abs": 17.0,
+     "attempted": 70,
+     "incumbent_failed": 0,
+     "challenger_failed": 0,
+     "missing": 0,
+     "unparsed_incumbent": 0,
+     "unparsed_challenger": 0,
+     "better": 6.0,
+     "worse": 11.0
+    },
+    "used": {
+     "method": "pooled",
+     "mean": -0.025634928431928633,
+     "sd": 0.031081509384200137,
+     "low": -0.05671643781612877,
+     "high": 0.005446580952271504,
+     "verdict": "insufficient"
+    },
+    "plain": {
+     "method": "plain",
+     "mean": -0.07142857142857142,
+     "sd": 0.05976143046671968,
+     "low": -0.1480188207147194,
+     "high": 0.005161677857576527,
+     "verdict": "insufficient"
+    },
+    "pooled": {
+     "method": "pooled",
+     "mean": -0.025634928431928633,
+     "sd": 0.031081509384200137,
+     "low": -0.05671643781612877,
+     "high": 0.005446580952271504,
+     "verdict": "insufficient"
+    },
+    "prior": {
+     "mean": -0.05208333333333335,
+     "sd": 0.05897672008625795
+    },
+    "cost": {
+     "incumbent": 0.010509028571428571,
+     "challenger": 0.0015595914285714285,
+     "saving": 0.008949437142857142,
+     "basis": {
+      "incumbent": "listed",
+      "challenger": "listed"
+     }
+    },
+    "recurring": 0.008949437142857142
+   },
+   {
+    "task": "SQL drafts",
+    "verdict": "insufficient",
+    "reason": "failures_incumbent",
+    "reason_title": "Current model has failed calls",
+    "why": "18 of 150 calls by the current model failed (12%). Your data may no longer be representative, and scoring failures as wrong would make it look weaker than it is, which is how harmful switches get approved.",
+    "change": "Rerun the failed calls and import the file again.",
+    "notes": [],
+    "share": 0.16666666666666666,
+    "incumbent": "Atlas-2 (example)",
+    "counts": {
+     "task": "SQL drafts",
+     "n": 132,
+     "sum_diff": 4.0,
+     "sum_abs": 22.0,
+     "attempted": 150,
+     "incumbent_failed": 18,
+     "challenger_failed": 0,
+     "missing": 0,
+     "unparsed_incumbent": 0,
+     "unparsed_challenger": 0,
+     "better": 13.0,
+     "worse": 9.0
+    },
+    "used": null,
+    "plain": null,
+    "pooled": null,
+    "prior": {
+     "mean": -0.07152777777777779,
+     "sd": 0.05897672008625795
+    },
+    "cost": {
+     "incumbent": 0.007193598484848484,
+     "challenger": 0.0010044906666666666,
+     "saving": 0.0061891078181818176,
+     "basis": {
+      "incumbent": "listed",
+      "challenger": "listed"
+     }
+    },
+    "recurring": 0.0061891078181818176
+   },
+   {
+    "task": "Ticket triage",
+    "verdict": "switch",
+    "reason": "clears_floor",
+    "reason_title": "Within your limit",
+    "why": "With 260 shared answers here, your other tasks and earlier models taken together, the new model looks 0.6 points better, and the likely range runs from 1.4 points worse to 2.5 points better. All of that range is inside your limit of 5 points worse.",
+    "change": "A stricter limit, a price rise or new failures would reopen this.",
+    "notes": [],
+    "share": 0.28888888888888886,
+    "incumbent": "Atlas-2 (example)",
+    "counts": {
+     "task": "Ticket triage",
+     "n": 260,
+     "sum_diff": 4.0,
+     "sum_abs": 34.0,
+     "attempted": 260,
+     "incumbent_failed": 0,
+     "challenger_failed": 0,
+     "missing": 0,
+     "unparsed_incumbent": 0,
+     "unparsed_challenger": 0,
+     "better": 19.0,
+     "worse": 15.0
+    },
+    "used": {
+     "method": "pooled",
+     "mean": 0.005862436257580275,
+     "sd": 0.019575518204782916,
+     "low": -0.013713081947202641,
+     "high": 0.02543795446236319,
+     "verdict": "switch"
+    },
+    "plain": {
+     "method": "plain",
+     "mean": 0.015384615384615385,
+     "sd": 0.022667138723740925,
+     "low": -0.013665589603730984,
+     "high": 0.04443482037296176,
+     "verdict": "switch"
+    },
+    "pooled": {
+     "method": "pooled",
+     "mean": 0.005862436257580275,
+     "sd": 0.019575518204782916,
+     "low": -0.013713081947202641,
+     "high": 0.02543795446236319,
+     "verdict": "switch"
+    },
+    "prior": {
+     "mean": -0.04583333333333334,
+     "sd": 0.05897672008625795
+    },
+    "cost": {
+     "incumbent": 0.001497023076923077,
+     "challenger": 0.0002219423076923077,
+     "saving": 0.0012750807692307692,
+     "basis": {
+      "incumbent": "listed",
+      "challenger": "listed"
+     }
+    },
+    "recurring": 0.0012750807692307692
+   }
+  ],
+  "notes": [
+   {
+    "code": "prior_other_incumbent",
+    "title": "History describes another model",
+    "text": "The history compares newcomers with the best known model on each task. Where your current model is a different one, the plain 90% rule decides."
+   }
+  ],
+  "overall": {
+   "quality_change": 9.70601669313296e-05,
+   "quality_change_low": -0.011462261891450817,
+   "limit": 0.02,
+   "over_limit": false,
+   "switched_share": 0.5555555555555556
+  },
+  "economics": {
+   "monthly_cost_now": 1530.3747979797981,
+   "monthly_net": 332.07574999999997,
+   "monthly_net_low": 332.07574999999997,
+   "monthly_net_high": 332.07574999999997,
+   "upfront": 450.7912538,
+   "labels": 900,
+   "months": 12,
+   "net_over_period": 3534.1177461999996,
+   "break_even_requests": 339374,
+   "never_pays_back": false,
+   "extra_errors_per_month": -24.265041732832398,
+   "extra_errors_per_month_cautious": 2865.565472862704,
+   "missed_undecided": 431.89632575757565,
+   "missed_rejected": 546.61
+  },
+  "sensitivity": [
+   {
+    "input": "Monthly requests",
+    "low": {
+     "label": "halved",
+     "net": 1541.6632461999998,
+     "monthly_net": 166.03787499999999,
+     "switched": 2
+    },
+    "high": {
+     "label": "doubled",
+     "net": 7519.026746199999,
+     "monthly_net": 664.1514999999999,
+     "switched": 2
+    }
+   },
+   {
+    "input": "New model's price",
+    "low": {
+     "label": "halved",
+     "net": 3868.3580397666665,
+     "monthly_net": 359.89613888888886,
+     "switched": 2
+    },
+    "high": {
+     "label": "doubled",
+     "net": 2865.6371590666663,
+     "monthly_net": 276.4349722222222,
+     "switched": 2
+    }
+   },
+   {
+    "input": "Quality limit per task",
+    "low": {
+     "label": "3 points",
+     "net": 3534.1177461999996,
+     "monthly_net": 332.07574999999997,
+     "switched": 2
+    },
+    "high": {
+     "label": "7 points",
+     "net": 5622.3197462,
+     "monthly_net": 506.0925833333333,
+     "switched": 3
+    }
+   },
+   {
+    "input": "Price per graded answer",
+    "low": {
+     "label": "halved",
+     "net": 3759.1177461999996,
+     "monthly_net": 332.07574999999997,
+     "switched": 2
+    },
+    "high": {
+     "label": "doubled",
+     "net": 3084.1177461999996,
+     "monthly_net": 332.07574999999997,
+     "switched": 2
+    }
+   }
+  ],
+  "prices": {
+   "Atlas-2 (example)": {
+    "input": 2.5,
+    "output": 12.0,
+    "basis": "listed",
+    "as_of": "2026-12-01",
+    "source": "Invented for the synthetic example",
+    "stale": false
+   },
+   "Comet-mini (example)": {
+    "input": 0.4,
+    "output": 1.8,
+    "basis": "listed",
+    "as_of": "2026-12-01",
+    "source": "Invented for the synthetic example",
+    "stale": false
+   }
+  },
+  "inputs": [
+   {
+    "name": "Quality limit per task",
+    "value": "5 points",
+    "kind": "policy"
+   },
+   {
+    "name": "Overall quality limit (warning only)",
+    "value": "2 points",
+    "kind": "policy"
+   },
+   {
+    "name": "Requests per month",
+    "value": "250,000",
+    "kind": "assumed"
+   },
+   {
+    "name": "Task mix",
+    "value": "same as the evidence file",
+    "kind": "assumed"
+   },
+   {
+    "name": "Price per graded answer",
+    "value": "$0.5",
+    "kind": "assumed"
+   },
+   {
+    "name": "Cost of one extra wrong answer",
+    "value": "$0",
+    "kind": "assumed"
+   },
+   {
+    "name": "Current model already graded",
+    "value": "yes",
+    "kind": "assumed"
+   },
+   {
+    "name": "Graded items counted as testing cost",
+    "value": "900",
+    "kind": "measured"
+   },
+   {
+    "name": "Price of Atlas-2 (example), per million tokens",
+    "value": "$2.5 in, $12 out (read 2026-12-01)",
+    "kind": "listed"
+   },
+   {
+    "name": "Price of Comet-mini (example), per million tokens",
+    "value": "$0.4 in, $1.8 out (read 2026-12-01)",
+    "kind": "listed"
+   }
+  ],
+  "settings": {
+   "evidence_id": 2,
+   "incumbent_run": "atlas-2-2026-11",
+   "challenger_run": "comet-mini-2026-11",
+   "incumbent_by_task": {},
+   "task_floor": 0.05,
+   "overall_floor": 0.02,
+   "monthly_requests": 250000.0,
+   "shares": null,
+   "prices": {},
+   "challenger_price_multiple": 1.0,
+   "label_price": 0.5,
+   "error_cost": 0.0,
+   "incumbent_graded": true,
+   "planned_labels": null,
+   "months": 12.0,
+   "challenger_outage": 0.0,
+   "challenger_retry_rate": 0.0,
+   "use_history": true
+  }
+ },
+ "prior": {
+  "sha256": "e6dc82fa9d5e95575c72b9018b7441b27da2828ec88677016c48539c4b412430",
+  "body": {
+   "tasks": [
+    "Call summaries",
+    "Order extraction",
+    "Policy answers",
+    "SQL drafts",
+    "Ticket triage"
+   ],
+   "mean": [
+    -0.06180555555555552,
+    -0.04930555555555555,
+    -0.05208333333333335,
+    -0.07152777777777779,
+    -0.04583333333333334
+   ],
+   "var_shared": 0.002691296296296296,
+   "var_task": 0.0007869572158365264,
+   "disagreement": [
+    0.2159722222222222,
+    0.23263888888888892,
+    0.21875000000000003,
+    0.22569444444444445,
+    0.18611111111111112
+   ],
+   "known_models": 6,
+   "source": "evidence 1: history.csv",
+   "reference": [
+    "Birch-L (example)",
+    "Atlas-2 (example)",
+    "Atlas-2 (example)",
+    "Atlas-2 (example)",
+    "Atlas-2 (example)"
+   ]
+  },
+  "validation": {
+   "checked": true,
+   "pooled_loss": 0.17555555555555552,
+   "plain_loss": 0.18472222222222223,
+   "families_held_out": [
+    "atlas",
+    "birch",
+    "cedar",
+    "dune"
+   ],
+   "labels_per_task": [
+    16,
+    32,
+    64
+   ],
+   "draws": 10
+  }
+ }
+}

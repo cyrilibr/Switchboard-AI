@@ -1,0 +1,212 @@
+{
+ "why": "Made after the test, because an audit asked which rows the filter keeps (SB2-12). It describes and decides nothing.",
+ "results": {
+  "as_run": {
+   "data": {
+    "models": 228,
+    "benchmarks": 91,
+    "cells": 3134,
+    "train_until": "2026-01-06",
+    "test_from": "2026-04-22",
+    "test_to": "2026-08-13",
+    "train_models": 136,
+    "development_models": 21,
+    "test_models": 34,
+    "hidden_test_cells": 228
+   },
+   "best_baseline": "B2 nearest",
+   "methods": {
+    "B0 median": {
+     "settings": {},
+     "dev_mae": 15.29,
+     "test_mae": 17.68,
+     "within_5_points": 0.164,
+     "half_width_90": 31.9,
+     "coverage_90": 0.879
+    },
+    "B1 additive": {
+     "settings": {
+      "shrink": 1
+     },
+     "dev_mae": 9.72,
+     "test_mae": 10.87,
+     "within_5_points": 0.326,
+     "half_width_90": 20.9,
+     "coverage_90": 0.887
+    },
+    "B2 nearest": {
+     "settings": {
+      "k": 5,
+      "shrink": 0.5
+     },
+     "dev_mae": 8.14,
+     "test_mae": 9.58,
+     "within_5_points": 0.413,
+     "half_width_90": 18.0,
+     "coverage_90": 0.861
+    },
+    "M low-rank": {
+     "settings": {
+      "rank": 8,
+      "lambda": 3,
+      "shrink": 1
+     },
+     "dev_mae": 8.34,
+     "test_mae": 10.01,
+     "within_5_points": 0.393,
+     "half_width_90": 17.8,
+     "coverage_90": 0.862
+    }
+   },
+   "low_rank_minus_baseline": {
+    "mae": 0.43,
+    "low": -0.04,
+    "high": 0.91
+   },
+   "checks": {
+    "beats_baseline": false,
+    "covers_85_percent": true,
+    "half_width_at_most_10": false
+   },
+   "considered_for_a_later_release": false
+  },
+  "published_by_the_maker": {
+   "data": {
+    "models": 227,
+    "benchmarks": 82,
+    "cells": 2847,
+    "train_until": "2026-01-06",
+    "test_from": "2026-04-22",
+    "test_to": "2026-08-13",
+    "train_models": 136,
+    "development_models": 20,
+    "test_models": 28,
+    "hidden_test_cells": 185
+   },
+   "best_baseline": "B2 nearest",
+   "methods": {
+    "B0 median": {
+     "settings": {},
+     "dev_mae": 14.84,
+     "test_mae": 15.22,
+     "within_5_points": 0.181,
+     "half_width_90": 29.5,
+     "coverage_90": 0.911
+    },
+    "B1 additive": {
+     "settings": {
+      "shrink": 0.5
+     },
+     "dev_mae": 8.56,
+     "test_mae": 9.89,
+     "within_5_points": 0.345,
+     "half_width_90": 18.7,
+     "coverage_90": 0.872
+    },
+    "B2 nearest": {
+     "settings": {
+      "k": 3,
+      "shrink": 0.5
+     },
+     "dev_mae": 7.09,
+     "test_mae": 8.66,
+     "within_5_points": 0.453,
+     "half_width_90": 16.0,
+     "coverage_90": 0.851
+    },
+    "M low-rank": {
+     "settings": {
+      "rank": 4,
+      "lambda": 0.3,
+      "shrink": 1
+     },
+     "dev_mae": 7.34,
+     "test_mae": 8.98,
+     "within_5_points": 0.432,
+     "half_width_90": 15.3,
+     "coverage_90": 0.832
+    }
+   },
+   "low_rank_minus_baseline": {
+    "mae": 0.32,
+    "low": -0.29,
+    "high": 0.95
+   },
+   "checks": {
+    "beats_baseline": false,
+    "covers_85_percent": false,
+    "half_width_at_most_10": false
+   },
+   "considered_for_a_later_release": false
+  },
+  "as_run_and_unknown_source": {
+   "data": {
+    "models": 229,
+    "benchmarks": 91,
+    "cells": 3168,
+    "train_until": "2026-01-06",
+    "test_from": "2026-04-15",
+    "test_to": "2026-08-13",
+    "train_models": 137,
+    "development_models": 21,
+    "test_models": 34,
+    "hidden_test_cells": 228
+   },
+   "best_baseline": "B2 nearest",
+   "methods": {
+    "B0 median": {
+     "settings": {},
+     "dev_mae": 15.07,
+     "test_mae": 17.2,
+     "within_5_points": 0.169,
+     "half_width_90": 32.9,
+     "coverage_90": 0.898
+    },
+    "B1 additive": {
+     "settings": {
+      "shrink": 0.5
+     },
+     "dev_mae": 9.72,
+     "test_mae": 10.42,
+     "within_5_points": 0.343,
+     "half_width_90": 21.7,
+     "coverage_90": 0.897
+    },
+    "B2 nearest": {
+     "settings": {
+      "k": 5,
+      "shrink": 0.5
+     },
+     "dev_mae": 8.08,
+     "test_mae": 9.23,
+     "within_5_points": 0.431,
+     "half_width_90": 18.7,
+     "coverage_90": 0.873
+    },
+    "M low-rank": {
+     "settings": {
+      "rank": 8,
+      "lambda": 3,
+      "shrink": 1
+     },
+     "dev_mae": 8.53,
+     "test_mae": 9.35,
+     "within_5_points": 0.402,
+     "half_width_90": 17.7,
+     "coverage_90": 0.876
+    }
+   },
+   "low_rank_minus_baseline": {
+    "mae": 0.12,
+    "low": -0.4,
+    "high": 0.65
+   },
+   "checks": {
+    "beats_baseline": false,
+    "covers_85_percent": true,
+    "half_width_at_most_10": false
+   },
+   "considered_for_a_later_release": false
+  }
+ }
+}

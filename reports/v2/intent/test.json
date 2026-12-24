@@ -1,0 +1,472 @@
+{
+ "model": {
+  "intent.json": "2ea595dfff5cdfeacbe0714bec62e4df95f09f9a547a4ca8f0ea5bfba07063a4",
+  "chosen": {
+   "candidate": "D",
+   "C": 16,
+   "min_df": 2,
+   "real_weight": 3,
+   "cut": 0.3,
+   "macro_f1": 0.6541,
+   "micro_f1": 0.6316
+  }
+ },
+ "first_test": {
+  "labels_judged": [
+   "writing",
+   "learning",
+   "math",
+   "coding",
+   "research"
+  ],
+  "rules": {
+   "n": 250,
+   "macro_f1": 0.398,
+   "micro_f1": 0.4907,
+   "f1": {
+    "writing": 0.657,
+    "learning": 0.37,
+    "math": 0.25,
+    "coding": 0.647,
+    "research": 0.067,
+    "data": 0.364,
+    "documents": null,
+    "vision": 0.0,
+    "summarize": 0.571,
+    "translate": 0.8
+   },
+   "positives": {
+    "writing": 78,
+    "learning": 40,
+    "math": 8,
+    "coding": 51,
+    "research": 23,
+    "data": 5,
+    "documents": 0,
+    "vision": 1,
+    "summarize": 3,
+    "translate": 6
+   },
+   "predicted": {
+    "writing": 59,
+    "learning": 52,
+    "math": 8,
+    "coding": 51,
+    "research": 7,
+    "data": 6,
+    "documents": 6,
+    "vision": 20,
+    "summarize": 4,
+    "translate": 4
+   },
+   "nothing_found": 0.372,
+   "nothing_found_when_labelled": 0.348,
+   "false_task_when_none": 0.522,
+   "strongest_right": 0.549
+  },
+  "learned": {
+   "n": 250,
+   "macro_f1": 0.457,
+   "micro_f1": 0.5551,
+   "f1": {
+    "writing": 0.639,
+    "learning": 0.477,
+    "math": 0.133,
+    "coding": 0.645,
+    "research": 0.39,
+    "data": 0.571,
+    "documents": null,
+    "vision": 0.0,
+    "summarize": 0.5,
+    "translate": 0.5
+   },
+   "positives": {
+    "writing": 78,
+    "learning": 40,
+    "math": 8,
+    "coding": 51,
+    "research": 23,
+    "data": 5,
+    "documents": 0,
+    "vision": 1,
+    "summarize": 3,
+    "translate": 6
+   },
+   "predicted": {
+    "writing": 113,
+    "learning": 48,
+    "math": 7,
+    "coding": 42,
+    "research": 18,
+    "data": 2,
+    "documents": 2,
+    "vision": 4,
+    "summarize": 1,
+    "translate": 2
+   },
+   "nothing_found": 0.188,
+   "nothing_found_when_labelled": 0.157,
+   "false_task_when_none": 0.674,
+   "strongest_right": 0.632,
+   "calibration_error": 0.0255,
+   "confusion_strongest": {
+    "writing": {
+     "writing": 67,
+     "learning": 6,
+     "coding": 3,
+     "documents": 1
+    },
+    "learning": {
+     "learning": 20,
+     "writing": 13,
+     "research": 4,
+     "coding": 2
+    },
+    "math": {
+     "research": 3,
+     "math": 2,
+     "learning": 1,
+     "writing": 1
+    },
+    "coding": {
+     "coding": 29,
+     "writing": 9,
+     "learning": 5,
+     "research": 4
+    },
+    "research": {
+     "learning": 7,
+     "research": 6,
+     "writing": 6,
+     "coding": 4
+    },
+    "data": {
+     "data": 2,
+     "learning": 1,
+     "coding": 1,
+     "writing": 1
+    },
+    "vision": {
+     "documents": 1
+    },
+    "summarize": {
+     "writing": 2,
+     "summarize": 1
+    },
+    "translate": {
+     "writing": 4,
+     "translate": 2
+    }
+   }
+  },
+  "gain_macro_f1": {
+   "estimate": 0.0589,
+   "low": -0.0409,
+   "high": 0.1677
+  }
+ },
+ "unread_test": {
+  "labels_judged": [
+   "writing",
+   "learning",
+   "coding",
+   "research"
+  ],
+  "rules": {
+   "n": 162,
+   "macro_f1": 0.4475,
+   "micro_f1": 0.4846,
+   "f1": {
+    "writing": 0.652,
+    "learning": 0.492,
+    "math": 0.222,
+    "coding": 0.566,
+    "research": 0.08,
+    "data": null,
+    "documents": null,
+    "vision": null,
+    "summarize": null,
+    "translate": 1.0
+   },
+   "positives": {
+    "writing": 55,
+    "learning": 31,
+    "math": 4,
+    "coding": 27,
+    "research": 19,
+    "data": 0,
+    "documents": 0,
+    "vision": 0,
+    "summarize": 0,
+    "translate": 1
+   },
+   "predicted": {
+    "writing": 37,
+    "learning": 30,
+    "math": 5,
+    "coding": 26,
+    "research": 6,
+    "data": 2,
+    "documents": 8,
+    "vision": 8,
+    "summarize": 0,
+    "translate": 1
+   },
+   "nothing_found": 0.469,
+   "nothing_found_when_labelled": 0.419,
+   "false_task_when_none": 0.269,
+   "strongest_right": 0.522
+  },
+  "learned": {
+   "n": 162,
+   "macro_f1": 0.5649,
+   "micro_f1": 0.6093,
+   "f1": {
+    "writing": 0.735,
+    "learning": 0.533,
+    "math": 0.182,
+    "coding": 0.679,
+    "research": 0.312,
+    "data": null,
+    "documents": null,
+    "vision": null,
+    "summarize": null,
+    "translate": 1.0
+   },
+   "positives": {
+    "writing": 55,
+    "learning": 31,
+    "math": 4,
+    "coding": 27,
+    "research": 19,
+    "data": 0,
+    "documents": 0,
+    "vision": 0,
+    "summarize": 0,
+    "translate": 1
+   },
+   "predicted": {
+    "writing": 62,
+    "learning": 29,
+    "math": 7,
+    "coding": 29,
+    "research": 13,
+    "data": 0,
+    "documents": 0,
+    "vision": 0,
+    "summarize": 1,
+    "translate": 1
+   },
+   "nothing_found": 0.259,
+   "nothing_found_when_labelled": 0.213,
+   "false_task_when_none": 0.5,
+   "strongest_right": 0.654,
+   "calibration_error": 0.0163,
+   "confusion_strongest": {
+    "writing": {
+     "writing": 45,
+     "coding": 4,
+     "learning": 3,
+     "research": 2
+    },
+    "learning": {
+     "learning": 17,
+     "writing": 4,
+     "coding": 4,
+     "math": 3
+    },
+    "math": {
+     "writing": 2,
+     "learning": 2
+    },
+    "coding": {
+     "coding": 20,
+     "writing": 4,
+     "learning": 2,
+     "research": 1
+    },
+    "research": {
+     "learning": 7,
+     "research": 6,
+     "writing": 3,
+     "coding": 2
+    },
+    "translate": {
+     "translate": 1
+    }
+   }
+  },
+  "gain_macro_f1": {
+   "estimate": 0.1174,
+   "low": 0.0304,
+   "high": 0.1996
+  }
+ },
+ "french": {
+  "labels_judged": [
+   "writing",
+   "learning",
+   "coding",
+   "research",
+   "summarize"
+  ],
+  "rules": {
+   "n": 88,
+   "macro_f1": 0.29,
+   "micro_f1": 0.3651,
+   "f1": {
+    "writing": 0.667,
+    "learning": 0.069,
+    "math": null,
+    "coding": 0.571,
+    "research": 0.143,
+    "data": 0.0,
+    "documents": null,
+    "vision": null,
+    "summarize": 0.0,
+    "translate": 0.667
+   },
+   "positives": {
+    "writing": 24,
+    "learning": 22,
+    "math": 0,
+    "coding": 10,
+    "research": 8,
+    "data": 4,
+    "documents": 0,
+    "vision": 0,
+    "summarize": 5,
+    "translate": 3
+   },
+   "predicted": {
+    "writing": 18,
+    "learning": 7,
+    "math": 0,
+    "coding": 4,
+    "research": 6,
+    "data": 4,
+    "documents": 1,
+    "vision": 3,
+    "summarize": 1,
+    "translate": 6
+   },
+   "nothing_found": 0.568,
+   "nothing_found_when_labelled": 0.514,
+   "false_task_when_none": 0.143,
+   "strongest_right": 0.432
+  },
+  "learned": {
+   "n": 88,
+   "macro_f1": 0.3581,
+   "micro_f1": 0.5038,
+   "f1": {
+    "writing": 0.69,
+    "learning": 0.276,
+    "math": null,
+    "coding": 0.625,
+    "research": 0.2,
+    "data": 0.571,
+    "documents": null,
+    "vision": null,
+    "summarize": 0.0,
+    "translate": 0.5
+   },
+   "positives": {
+    "writing": 24,
+    "learning": 22,
+    "math": 0,
+    "coding": 10,
+    "research": 8,
+    "data": 4,
+    "documents": 0,
+    "vision": 0,
+    "summarize": 5,
+    "translate": 3
+   },
+   "predicted": {
+    "writing": 34,
+    "learning": 7,
+    "math": 1,
+    "coding": 6,
+    "research": 2,
+    "data": 3,
+    "documents": 0,
+    "vision": 0,
+    "summarize": 1,
+    "translate": 1
+   },
+   "nothing_found": 0.398,
+   "nothing_found_when_labelled": 0.378,
+   "false_task_when_none": 0.5,
+   "strongest_right": 0.486,
+   "calibration_error": 0.0278,
+   "confusion_strongest": {
+    "writing": {
+     "writing": 21,
+     "learning": 2,
+     "summarize": 1
+    },
+    "learning": {
+     "writing": 11,
+     "learning": 6,
+     "coding": 2,
+     "research": 1
+    },
+    "coding": {
+     "coding": 5,
+     "learning": 3,
+     "research": 1,
+     "writing": 1
+    },
+    "research": {
+     "writing": 3,
+     "coding": 3,
+     "research": 1,
+     "math": 1
+    },
+    "data": {
+     "data": 3,
+     "writing": 1
+    },
+    "summarize": {
+     "writing": 3,
+     "research": 1,
+     "documents": 1
+    },
+    "translate": {
+     "writing": 3
+    }
+   }
+  },
+  "gain_macro_f1": {
+   "estimate": 0.0681,
+   "low": -0.0062,
+   "high": 0.1555
+  }
+ },
+ "training": {
+  "written": 999,
+  "written_scenarios": 269,
+  "real": 240,
+  "development": 150,
+  "label_counts_real": {
+   "writing": 91,
+   "learning": 41,
+   "math": 9,
+   "coding": 38,
+   "research": 26,
+   "data": 1,
+   "documents": 0,
+   "vision": 0,
+   "summarize": 3,
+   "translate": 4
+  }
+ },
+ "labels_sha256": {
+  "labels_a.txt": "7f4b15b9899edda8547c46525ebd753a4865d8804a411cc1924cb62311651232",
+  "labels_b.txt": "bf74a534bb7d510cb29d4cd2ebfe1deaa87d59ffd8d3da1e161327128012d81c",
+  "labels_c.txt": "1479495af82a588e10d8c1a956297c43f21c4d5fddeb6df56260aa00e2293330",
+  "labels_fr.txt": "e7cc43e6576ad49827eb88ae1b64e110e5e20fc4ed3157426f39b38da0d5d9f5"
+ },
+ "ships": "rules"
+}

@@ -1,0 +1,29 @@
+[project]
+name = "switchboard-ai"
+version = "2.0.0rc2"
+description = "Evidence-based decisions about replacing one language model with another"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.168.4",
+    "numpy",
+    "scipy",
+    "uvicorn>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest",
+]
+research = ["polars", "scikit-learn"]
+plots = [
+    "matplotlib>=3.11.2",
+]
+
+[tool.uv]
+package = false
+default-groups = ["dev", "research", "plots"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

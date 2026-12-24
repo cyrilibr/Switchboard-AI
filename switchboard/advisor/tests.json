@@ -1,0 +1,7 @@
+{
+ "writing": {"arena-creative": ["story", "stories", "poem*", "novel", "fiction", "creative", "dialogue*", "screenplay*", "lyrics", "song", "songs", "fairy tale*", "fanfic*", "une histoire", "poeme*", "conte"]},
+ "math": {"otis-aime": ["homework", "school", "algebra", "geometry", "trigonometry", "fractions", "exam", "olympiad*", "competition", "devoirs", "lycee"]},
+ "coding": {"livebench-coding": ["debug*", "bug", "bugs", "fix", "refactor*", "unit test*", "pull request*"], "arena-web": ["website*", "web site*", "web page*", "webpage*", "landing page*", "web app*", "html", "css", "react", "frontend", "front end", "site web", "page web"]},
+ "research": {"livebench-research": ["report", "reports", "sources", "citations", "literature review", "market research", "competitor*", "competitive analysis", "in depth", "rapport"], "arena-search": ["latest", "news", "today", "today s", "this week", "this month", "this year", "right now", "up to date", "current", "currently", "recent", "2026", "2027", "actualite*", "aujourd hui"]},
+ "vision": {"arena-ocr": ["handwritten", "handwriting", "receipt*", "ocr", "transcribe", "text in", "text from", "read the text", "manuscrit*"], "arena-diagrams": ["chart*", "diagram*", "graph", "graphs", "figure", "figures", "flowchart*", "graphique*"], "furniture": ["furniture", "assembl*"]}
+}

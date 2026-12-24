@@ -1,0 +1,11 @@
+{
+ "economy": ["cheap*", "on a budget", "tight budget", "low budget", "small budget", "limited budget", "low cost", "lowest cost", "lowest price", "inexpensive", "save money", "least expensive", "pas cher", "moins cher"],
+ "quality": ["best possible", "most accurate", "highest quality", "top quality", "best quality", "accuracy matters", "must be right", "no mistakes", "meilleure qualite"],
+ "only_mine": ["my subscription*", "my existing subscription*", "existing subscription*", "subscriptions i have", "current subscription*", "already pay for", "already paying for", "already subscribe*", "models i have", "apps i have", "tools i have", "mon abonnement", "mes abonnements"],
+ "pdf": ["pdf*", "scanned"],
+ "open_weights": ["self host*", "open source model*", "open source llm*", "open source ai", "open weight*", "run locally", "runs locally", "run it locally", "works offline", "work offline", "fully offline", "completely offline", "offline model*", "offline on", "on premise*", "own computer", "own machine", "own hardware", "own server*", "without internet", "hors ligne", "en local"],
+ "context": ["long document*", "entire book", "whole book", "whole codebase", "entire codebase", "hundreds of pages", "very long"],
+ "sensitive": ["confidential", "private data", "private document*", "personal data", "patient data", "patient record*", "medical record*", "gdpr", "rgpd", "confidentiel*", "donnees personnelles", "sensitive data", "sensitive information", "sensitive document*"],
+ "makes_images": ["generate an image", "generate image*", "generate images", "create an image", "create images", "make an image", "image of", "image generator*", "image generation", "text to image", "image prompt*", "prompt for an image", "midjourney", "stable diffusion", "dall e", "draw me", "draw a", "drawing of", "make a logo", "design a logo", "create a logo", "logo for", "logo image", "generate a picture", "picture of a", "make a picture", "generate a video", "make a video", "create a video", "video of a", "cree une image", "genere une image", "dessine*"],
+ "recent": ["latest", "today", "today s", "tonight", "yesterday", "this week", "this month", "this year", "right now", "up to date", "current events", "current price*", "2026", "2027", "actualite*", "aujourd hui", "cette semaine", "cette annee", "latest news", "news about", "the news", "news today"]
+}

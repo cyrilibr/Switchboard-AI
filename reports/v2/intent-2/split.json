@@ -1,0 +1,22 @@
+{
+ "english": {
+  "named_by_a_keyword": {
+   "requests": 91,
+   "first_task_right": 0.846
+  },
+  "guessed_by_the_model": {
+   "requests": 143,
+   "first_task_right": 0.678
+  }
+ },
+ "french": {
+  "named_by_a_keyword": {
+   "requests": 44,
+   "first_task_right": 0.864
+  },
+  "guessed_by_the_model": {
+   "requests": 59,
+   "first_task_right": 0.458
+  }
+ }
+}

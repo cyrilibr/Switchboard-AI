@@ -1,0 +1,38 @@
+{
+ "corrects": "strongest_right of the keyword rules in test.json",
+ "why": "a request without any keyword counted as a guess for the first task, writing",
+ "found_by": "independent audit of 2.0.0-rc.1, SB2-01",
+ "effect": "The decision of the first round compared macro-F1, which is not affected.",
+ "parts": {
+  "first_test": {
+   "requests": 250,
+   "with_a_task": 204,
+   "rules_published": 0.549,
+   "rules_corrected": 0.451,
+   "counted_right_without_a_guess": 20,
+   "rules_right_when_they_guess": 0.692,
+   "learned_published": 0.632,
+   "learned_with_its_cut": 0.574
+  },
+  "unread_test": {
+   "requests": 162,
+   "with_a_task": 136,
+   "rules_published": 0.522,
+   "rules_corrected": 0.404,
+   "counted_right_without_a_guess": 16,
+   "rules_right_when_they_guess": 0.696,
+   "learned_published": 0.654,
+   "learned_with_its_cut": 0.588
+  },
+  "french": {
+   "requests": 88,
+   "with_a_task": 74,
+   "rules_published": 0.432,
+   "rules_corrected": 0.311,
+   "counted_right_without_a_guess": 9,
+   "rules_right_when_they_guess": 0.639,
+   "learned_published": 0.486,
+   "learned_with_its_cut": 0.432
+  }
+ }
+}

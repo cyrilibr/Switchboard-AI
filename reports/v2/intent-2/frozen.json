@@ -1,0 +1,21 @@
+{
+ "sha256": {
+  "rules.json": "f0b0fe6715d827af6fcd64be4f58d5c271f36c10a3a1d2d5fb8b21cf4a1faf3c",
+  "needs.json": "7fb3a458e9c4c63827aa71f4fc2fb62596cb95abf3d21fada1f72783c19fed26",
+  "reader.json": "3d7e4f7910bc5f518eeaf4f659c2c5d563684143cffffedd7d94f739f9df63f0",
+  "intent.py": "38ad3ec3a030cb23f0555ef7d900d59ff4ed3f27f24da164ac9bf2ae66cae927",
+  "weak.json": "a297a115e1191aa05b55f70c25b20d901726e732404fc30388f795c913adaee6"
+ },
+ "chosen": {
+  "setting": {
+   "C": 1,
+   "min_words": 10,
+   "min_pieces": 40,
+   "real_weight": 3,
+   "balanced": true
+  },
+  "terms": 1546,
+  "cut": 0.5,
+  "macro_f1": 0.5648
+ }
+}
