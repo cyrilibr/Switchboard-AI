@@ -11,7 +11,7 @@ Switchboard AI is a local-first web application and standalone offline demo that
 
 It runs entirely on your own computer. It calls no AI API, connects to no external service, and never stores or transmits the requests you type.
 
-[Try the offline demo](#try-the-offline-demo-no-install) · [Run the full app](#run-the-full-application-locally) · [Product tour](#product-tour) · [Architecture](#architecture) · [Case study](docs/case-study.md) · [Verified evidence](#verified-at-release) · [Known limitations](#known-limitations)
+**[Try the interactive demo](https://cyrilibr.github.io/Switchboard-AI/)** · [Download offline HTML](#try-the-interactive-demo-no-install) · [Run the full app](#run-the-full-application-locally) · [Product tour](#product-tour) · [Architecture](#architecture) · [Case study](docs/case-study.md) · [Verified evidence](#verified-at-release) · [Known limitations](#known-limitations)
 
 `Python 3.12` · `FastAPI` · `SQLite` · `React 19` · `TypeScript` · `Vite` · `Playwright`
 
@@ -27,7 +27,10 @@ It runs entirely on your own computer. It calls no AI API, connects to no extern
 
 ---
 
-## Try the offline demo (no install)
+## Try the interactive demo (no install)
+
+- **Open in your browser:** **[https://cyrilibr.github.io/Switchboard-AI/](https://cyrilibr.github.io/Switchboard-AI/)** — serves the audited `2.0.0-rc.2` standalone bundle directly over HTTPS with a strict hash-enforced CSP (`connect-src 'none'`), zero external API calls, and tab-scoped `sessionStorage`.
+- **Or download for offline use:**
 
 1. Download **`Switchboard-AI-Demo-2.0.0-rc.2.html`** (and optional `SHA256SUMS-2.0.0-rc.2.txt`) from the [GitHub Release](https://github.com/cyrilibr/Switchboard-AI/releases).
 2. *(Optional)* Verify its SHA-256 hash:
