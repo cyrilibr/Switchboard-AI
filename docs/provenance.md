@@ -63,4 +63,4 @@ A repository licence does not prove permission for every text quoted inside it, 
 | Fonts and libraries in the built pages | [licences.md](licences.md) |
 | Python packages | Downloaded at first start, under their own licences |
 
-The project's own code, documents and invented examples have no licence yet, so all rights are reserved until the owner chooses one.
+The project's original software and associated software documentation are licensed under [MIT](../LICENSE) to the extent of the owner's rights. Benchmark records and results, model and pricing data, derived tables and weights, research datasets and example data are excluded from this grant and retain their applicable terms.
